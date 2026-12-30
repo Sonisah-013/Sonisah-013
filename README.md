@@ -1,6 +1,6 @@
 ### SONI SAH
 
-### BSc CSIT | Aspiring ML Engineer | Python & Data Science Enthusiast
+### BSc CSIT | Aspiring AI/ML Engineer | Python & Data Science Enthusiast
 
 
 ---
